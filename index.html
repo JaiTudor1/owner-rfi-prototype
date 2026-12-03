@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Owner RFI prototype – Jai</title>
+  <meta name="description" content="Case study prototype: Owner RFI flow with redesigned Address and Contact info steps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Prototype controls: not part of the product UI -->
+  <div class="proto-bar" role="region" aria-label="Prototype controls">
+    <span class="proto-label"><span class="long">Case study prototype</span><span class="short">Prototype</span></span>
+    <div class="proto-switch" role="group" aria-label="Version">
+      <button type="button" data-version="current">Current</button>
+      <button type="button" data-version="new">New (V2)</button>
+    </div>
+    <button type="button" class="proto-restart" data-action="restart">Restart</button>
+  </div>
+
+  <main class="app">
+    <div class="photo-bg" id="photo-bg" aria-hidden="true">
+      <span class="photo-label">Property photo</span>
+      <span class="chip" id="chip-bg"></span>
+    </div>
+
+    <section class="card" aria-live="polite">
+      <div class="progress" aria-hidden="true"><div class="progress-bar" id="bar"></div></div>
+      <header class="brand">
+        <span class="logo">evolve</span>
+        <button type="button" class="kebab" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>
+        </button>
+      </header>
+      <div class="photo-strip" id="photo-strip" aria-hidden="true">
+        <span class="photo-label">Property photo</span>
+        <span class="chip" id="chip-strip"></span>
+      </div>
+      <div class="screen" id="screen"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
