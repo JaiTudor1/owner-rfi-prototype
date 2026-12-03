@@ -2,7 +2,7 @@
 
 A clickable, mobile-first prototype of Evolve's Owner Request for Information (RFI) flow, made for a design case study.
 
-**Live prototype:** (https://jaitudor1.github.io/owner-rfi-prototype/?version=new#contact)
+**Live prototype:** (https://jaitudor1.github.io/owner-rfi-prototype/?version=new#start)
 
 ## What's in it
 
