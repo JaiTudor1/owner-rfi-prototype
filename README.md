@@ -6,7 +6,7 @@ A clickable, mobile-first prototype of Evolve's Owner Request for Information (R
 
 ## What's in it
 
-The flow follows today's desktop order:
+The flow follows today's order:
 
 Get started → Property type → Bedrooms → **Address (redesigned)** → Currently renting → Furnished → Timeline → **Contact info (redesigned)** → Book a call → Confirmation
 
@@ -53,10 +53,3 @@ Plain HTML, CSS and JavaScript with no build step or dependencies (fonts load fr
 - `app.js`: flow, screens and interactions
 
 To run it locally, open `index.html` in a browser.
-
-## Publish with GitHub Pages
-
-1. Create a new public repository on GitHub and upload these files to the root (Add file → Upload files).
-2. Go to Settings → Pages.
-3. Under "Build and deployment", choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
-4. After a minute or two, the site appears at `https://<your-username>.github.io/<repo-name>/`.
