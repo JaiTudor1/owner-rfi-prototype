@@ -374,7 +374,7 @@
     const btn = $('.celebrate');
     if (btn) btn.focus({ preventScroll: true });
     clearTimeout(celebrateTimer);
-    celebrateTimer = setTimeout(() => finishCelebrate(), 3200);
+    celebrateTimer = setTimeout(() => finishCelebrate(), 5000);
   }
   function finishCelebrate() {
     clearTimeout(celebrateTimer);
